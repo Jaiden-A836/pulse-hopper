@@ -1,0 +1,93 @@
+{
+  "launchyard_version": "0.1.0",
+  "pack": "default",
+  "pack_version": "0.1.0",
+  "spec": {
+    "title": "Pulse Hopper",
+    "slug": "pulse-hopper",
+    "genre": "platformer",
+    "seed": 589900235,
+    "os_target": "windows",
+    "edition": "rust-web",
+    "language": "rust",
+    "components": {
+      "hazard": {
+        "slot": "hazard",
+        "id": "falling_blocks",
+        "name": "Falling Blocks",
+        "desc": "Blocks that drop from the ceiling"
+      },
+      "movement": {
+        "slot": "movement",
+        "id": "double_jump",
+        "name": "Double Jump",
+        "desc": "Jump again in mid-air to reach high platforms"
+      },
+      "rules": {
+        "slot": "rules",
+        "id": "time_attack",
+        "name": "Time Attack",
+        "desc": "Race the clock to the flag",
+        "extra": {
+          "controls": "Left and Right to run, Up or W to jump. Hold a direction while jumping to leap forward.",
+          "intro": "Reach the flag before the timer runs out. Spare time is extra points."
+        }
+      },
+      "style": {
+        "slot": "style",
+        "id": "ascii",
+        "name": "ASCII Art",
+        "desc": "Everything drawn with text characters",
+        "extra": {
+          "font": "ui-monospace, \"SF Mono\", Menlo, Consolas, monospace",
+          "frame": "double",
+          "radius": "0px"
+        }
+      },
+      "theme": {
+        "slot": "theme",
+        "id": "cyber_mint",
+        "name": "Cyber Mint",
+        "desc": "Mint green on deep green, soft triangle-wave sound",
+        "extra": {
+          "accent": "#00FFAA",
+          "bg": "#081C15",
+          "danger": "#FF4D6D",
+          "root": "130.81",
+          "scale": "0, 2, 4, 7, 9",
+          "tempo": "124",
+          "text": "#D8FFF1",
+          "wave": "Triangle"
+        }
+      }
+    },
+    "params": {
+      "hazards": 1,
+      "height": 15,
+      "hue_shift": -11,
+      "targets": 5,
+      "tick_ms": 100,
+      "tone_shift": -3,
+      "turn_limit": 530,
+      "width": 30
+    },
+    "description": "Pulse Hopper is a platformer with Double Jump movement, Falling Blocks as hazards and Time Attack rules. It gets harder as you play, keeps your best score and has sound synthesized in code. Rust, browser window; covered by tests, no extra dependencies."
+  },
+  "fingerprint": "d361f2d280fa5a7faf65e03390da0173f812a1a563fcc181e3d905691f6124d0",
+  "files": [
+    "Cargo.toml",
+    "src/lib.rs",
+    "src/base.rs",
+    "src/main.rs",
+    "src/rng.rs",
+    "tests/cli.rs",
+    "README.md",
+    "src/gui.rs",
+    "src/app.rs",
+    "src/audio.rs",
+    "assets/index.html",
+    "tests/gui.rs",
+    ".github/workflows/ci.yml"
+  ],
+  "throwaway": false
+}
